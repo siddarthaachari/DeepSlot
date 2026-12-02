@@ -1,0 +1,160 @@
+.ai-button{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  width:65px;
+  height:65px;
+  border-radius:50%;
+  background:#2563eb;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:32px;
+  cursor:pointer;
+  z-index:99999;
+  box-shadow:0 5px 20px rgba(0,0,0,.3);
+  transition:.3s;
+}
+
+.ai-button:hover{
+  transform:scale(1.08);
+}
+
+.ai-chat{
+  position:fixed;
+  bottom:95px;
+  right:20px;
+  width:340px;
+  background:#fff;
+  border-radius:12px;
+  box-shadow:0 8px 30px rgba(0,0,0,.25);
+  overflow:hidden;
+  z-index:99999;
+}
+
+.ai-header{
+  background:#2563eb;
+  color:white;
+  padding:12px;
+  font-weight:bold;
+  text-align:center;
+}
+
+.ai-body{
+  padding:15px;
+}
+
+.ai-body input{
+  width:100%;
+  padding:10px;
+  border:1px solid #ddd;
+  border-radius:8px;
+  margin-bottom:10px;
+}
+
+.ai-body button{
+  width:100%;
+  padding:10px;
+  border:none;
+  background:#2563eb;
+  color:white;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.reply{
+  margin-top:15px;
+  background:#f5f5f5;
+  padding:10px;
+  border-radius:8px;
+  white-space:pre-wrap;
+}
+
+.user-msg{
+  background:#2563eb;
+  color:white;
+  padding:10px;
+  margin:8px 0;
+  border-radius:10px;
+  text-align:right;
+}
+
+.bot-msg{
+  background:#f3f4f6;
+  padding:10px;
+  margin:8px 0;
+  border-radius:10px;
+}
+
+.ai-input{
+  display:flex;
+  gap:10px;
+  margin-top:10px;
+}
+
+.ai-input input{
+  flex:1;
+  padding:12px;
+  border:1px solid #d1d5db;
+  border-radius:10px;
+  font-size:15px;
+}
+
+.ai-input button{
+  width:110px;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#2563eb;
+  color:#fff;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.ai-input button:hover{
+  background:#1d4ed8;
+}
+
+.messages{
+    height:250px;
+    overflow-y:auto;
+    margin-top:15px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    padding-right:5px;
+}
+
+.messages::-webkit-scrollbar{
+    width:6px;
+}
+
+.messages::-webkit-scrollbar-thumb{
+    background:#2563eb;
+    border-radius:10px;
+}
+
+.messages::-webkit-scrollbar-track{
+    background:#f1f5f9;
+}
+.typing {
+  color: #555;
+  font-style: italic;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0% {
+    opacity: 0.3;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.3;
+  }
+}

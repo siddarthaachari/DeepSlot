@@ -1,0 +1,36 @@
+[
+  {
+    "id": "1784028233213",
+    "email": "admin@deepslot.local",
+    "passwordHash": "$2a$10$Myi3GNiNd62H8utb3DN/6uuPF1h6/1Qy0gPqVO9ch5FZiwntMn5he",
+    "fullName": "Administrator",
+    "role": "admin"
+  },
+  {
+    "id": "1784028896100",
+    "email": "hemchand265@gmail.com",
+    "passwordHash": "$2a$10$d3Om2L78FPIQu5.oo8B9/Ommc4V7Xry8m39.PF8vtKSWbTpk5h/8e",
+    "fullName": "Hem Chand",
+    "role": "citizen"
+  },
+  {
+    "id": "1784030148858",
+    "email": "24095a3402@rgmcet.edu.in",
+    "passwordHash": "$2a$10$VQsgmCBQWjSBfzvVD0qSz.IYW243SuoiOtYZOkVQDVToAgCkywOzi",
+    "fullName": "Hem Chand",
+    "role": "officer",
+    "phone": "09676040930",
+    "address": "3/49, Masapeta, Rayachoty, kadapa dst",
+    "officeId": "1"
+  },
+  {
+    "id": "1784033267092",
+    "email": "hemchand080999@gmail.com",
+    "passwordHash": "$2a$10$wLJkCj4zmj/t//.4Z1q9aO8D5FvDn01UGgwHgH557PH.dekgb/6vC",
+    "fullName": "Hem Chand",
+    "role": "officer",
+    "phone": "9908100530",
+    "address": "2/23, Rayachoty , Guntur",
+    "officeId": "3"
+  }
+]

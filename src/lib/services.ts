@@ -1,0 +1,40 @@
+import type { Service } from '../types';
+
+export const services: Service[] = [
+  {
+    id: '1',
+    name: 'Property Registration',
+    code: 'PR-001',
+    description: 'Register property documents and agreements',
+    fee: 200,
+    documents_required: ['Identity Proof', 'Address Proof', 'Property Deed'],
+    processing_time: 3,
+    is_active: true,
+    created_at: new Date().toISOString(),
+    updated_at: new Date().toISOString(),
+  },
+  {
+    id: '2',
+    name: 'Mutation',
+    code: 'MU-002',
+    description: 'Transfer property ownership after registration',
+    fee: 250,
+    documents_required: ['Property Deed', 'Mutation Form', 'Tax Receipt'],
+    processing_time: 5,
+    is_active: true,
+    created_at: new Date().toISOString(),
+    updated_at: new Date().toISOString(),
+  },
+  {
+    id: '3',
+    name: 'Encumbrance Certificate',
+    code: 'EC-003',
+    description: 'Issue encumbrance certificate for property transactions',
+    fee: 150,
+    documents_required: ['Title Deed', 'Sale Agreement'],
+    processing_time: 2,
+    is_active: true,
+    created_at: new Date().toISOString(),
+    updated_at: new Date().toISOString(),
+  },
+];
